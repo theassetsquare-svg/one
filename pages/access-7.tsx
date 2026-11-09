@@ -11,13 +11,13 @@ export default function Access() {
       <SEO
         title="대전원나이트 오시는 길 — 대전 시내·청주·세종 30분, 주차 안내"
         description="가게는 시내에 있으며 청주·세종에서 자차로 약 30분 거리. 주차장·택시·교통편을 한 번에 정리했습니다. 도착 전에 교통편을 한 번 더 확인해 두시면 편합니다."
-        path="/access"
+        path="/access-7"
         ogImage="https://c.nolcool.com/og/access.png"
         ogImageAlt="대전원나이트 오시는 길 — 대전 시내·청주·세종 30분 거리 안내"
         ogTitle="대전원나이트 오시는 길"
         ogDesc="대전 시내 + 청주·세종 30분 거리, 주차·택시 안내."
       />
-      <Schema image="https://c.nolcool.com/og/access.png" path="/access" crumb="오시는길" pageType="WebPage" pageName="오시는 길 — 시내·청주·세종 30분" />
+      <Schema image="https://c.nolcool.com/og/access.png" path="/access-7" crumb="오시는길" pageType="WebPage" pageName="오시는 길 — 시내·청주·세종 30분" />
       <Layout>
         <div className="hero">
           <h1>대전원나이트 오시는 길</h1>
@@ -78,7 +78,7 @@ export default function Access() {
               적지 않았습니다. 지어낸 숫자를 보고 오시면 헛걸음이 되기 때문입니다.
             </p>
           </section>
-          <RelatedLinks current="/access" />
+          <RelatedLinks current="/access-7" />
         </div>
       </Layout>
     </>

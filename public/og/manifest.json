@@ -195,7 +195,7 @@
  },
  {
   "file": "first-visit.png",
-  "pageUrl": "https://c.nolcool.com/area/first-visit/",
+  "pageUrl": "https://c.nolcool.com/area/first-visit-7/",
   "pageType": "가게",
   "rule": "own",
   "subject": "대전원나이트",
@@ -241,7 +241,7 @@
  },
  {
   "file": "access.png",
-  "pageUrl": "https://c.nolcool.com/access",
+  "pageUrl": "https://c.nolcool.com/access-7",
   "pageType": "가게",
   "rule": "own",
   "subject": "대전원나이트",
@@ -517,7 +517,7 @@
  },
  {
   "file": "bulgwangdong-hobak-night.png",
-  "pageUrl": "https://c.nolcool.com/area/bulgwangdong-hobak-night-guide/",
+  "pageUrl": "https://c.nolcool.com/area/bulgwangdong-hobak-night-guide-7/",
   "pageType": "가게",
   "rule": "A",
   "subject": "불광동호박나이트",

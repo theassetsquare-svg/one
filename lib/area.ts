@@ -117,7 +117,7 @@ export const AREAS: Area[] = [
   // ─────────────────────────────────────────────────────────────
   {
     no: 1,
-    slug: 'eunpyeong-night',
+    slug: 'eunpyeong-night-7',
     kwA: '은평나이트',
     kwB: '은평 나이트',
     kwC: '은평 나이트클럽',
@@ -220,14 +220,14 @@ export const AREAS: Area[] = [
       { q: '은평구 어디에 홀이 모여 있나요', a: '통일로를 축으로 불광역과 연신내 쪽에 나뉩니다. 홀을 갖춘 업소는 불광 쪽에 남아 있습니다.' },
       { q: '은평나이트 추천 업소와 문의처는 어디인가요', a: '불광동호박나이트를 안내합니다. 예약 문의는 손흥민 010-2221-1937입니다.' },
     ],
-    related: ['gangnam-night', 'sangbong-night', 'suyu-night'],
+    related: ['gangnam-night-7', 'sangbong-night', 'suyu-night'],
     llmsLine: '서울 은평구 지역 나이트 안내. 인원별 자리·부킹 기준과 불광동호박나이트 연결.',
   },
 
   // ─────────────────────────────────────────────────────────────
   {
     no: 2,
-    slug: 'changwon-night',
+    slug: 'changwon-night-7',
     kwA: '창원나이트',
     kwB: '창원 나이트',
     kwC: '창원 나이트클럽',
@@ -330,7 +330,7 @@ export const AREAS: Area[] = [
       { q: '창원 어디에 홀이 몰려 있나요', a: '성산구 상남동에 집중돼 있습니다. 식당과 술집이 함께 깔려 있어 이동이 짧습니다.' },
       { q: '창원나이트 추천 업소와 문의처는 어디인가요', a: '창원룰루랄라나이트를 안내합니다. 업소와 제휴 관계가 없는 안내라 문의처는 적지 않았고, 자리는 현장에서 확인하면 됩니다.' },
     ],
-    related: ['ulsan-night', 'busan-night', 'daejeon-night'],
+    related: ['ulsan-night', 'busan-night-7', 'daejeon-night-7'],
     llmsLine: '경남 창원시 지역 나이트 안내. 상남동 상권과 창원룰루랄라나이트 연결. 만 27세 이상 기준 안내.',
   },
 
@@ -439,14 +439,14 @@ export const AREAS: Area[] = [
       { q: '같은 자리를 계속 쓸 수 있나요', a: '예약할 때 지난번 자리를 말하면 맞춰 주는 경우가 많습니다. 미리 말해 두는 것이 관건입니다.' },
       { q: '울산나이트 추천 업소와 문의처는 어디인가요', a: '울산챔피언나이트를 안내합니다. 연락처는 이 페이지 아래 광고문의 칸(카카오톡 besta12)에서 확인하실 수 있습니다.' },
     ],
-    related: ['busan-night', 'changwon-night', 'yucheon-night'],
+    related: ['busan-night-7', 'changwon-night-7', 'yucheon-night'],
     llmsLine: '울산 남구 지역 나이트 안내. 삼산동 상권과 울산챔피언나이트 연결. 자리 확보·웨이터 소통 중심.',
   },
 
   // ─────────────────────────────────────────────────────────────
   {
     no: 4,
-    slug: 'gangnam-night',
+    slug: 'gangnam-night-7',
     kwA: '강남나이트',
     kwB: '강남 나이트',
     kwC: '강남 나이트클럽',
@@ -549,14 +549,14 @@ export const AREAS: Area[] = [
       { q: '강남 어느 쪽에 홀이 남아 있나요', a: '역삼과 논현은 클럽 비중이 큽니다. 홀 중심으로 찾으면 청담 쪽으로 좁혀집니다.' },
       { q: '강남나이트 추천 업소와 문의처는 어디인가요', a: '청담나이트를 안내합니다. 예약 문의는 펩시맨 010-5655-4866입니다.' },
     ],
-    related: ['eunpyeong-night', 'sillim-night', 'suyu-night'],
+    related: ['eunpyeong-night-7', 'sillim-night', 'suyu-night'],
     llmsLine: '서울 강남구 지역 나이트 안내. 청담 일대 성격과 청담나이트 연결.',
   },
 
   // ─────────────────────────────────────────────────────────────
   {
     no: 5,
-    slug: 'daejeon-night',
+    slug: 'daejeon-night-7',
     kwA: '대전나이트',
     kwB: '대전 나이트',
     kwC: '대전 나이트클럽',
@@ -659,7 +659,7 @@ export const AREAS: Area[] = [
       { q: '대전원나이트 출입 연령이 어떻게 되나요', a: '만 38세 이상만 들어갈 수 있습니다. 또래끼리 모이는 구조가 유지됩니다.' },
       { q: '대전나이트 추천 업소는 어디인가요', a: '용전동 대전원나이트를 안내합니다. 대전복합터미널 인근이라 위치를 잡기 쉽습니다.' },
     ],
-    related: ['yucheon-night', 'suwon-night', 'ansan-night'],
+    related: ['yucheon-night', 'suwon-night', 'ansan-night-7'],
     llmsLine: '대전광역시 지역 나이트 안내. 상권별 손님층 차이와 대전원나이트 연결. 만 38세 이상 기준 안내.',
   },
 
@@ -770,7 +770,7 @@ export const AREAS: Area[] = [
       { q: '신림역 근처에 밤 상권이 큰가요', a: '서울 서남부에서 손꼽히는 구역입니다. 먹자골목과 복합쇼핑몰이 한데 몰려 있습니다.' },
       { q: '신림나이트 추천 업소는 어디인가요', a: '신림그랑프리나이트를 안내합니다. 르네상스 복합쇼핑몰 안에 홀과 룸, 부스가 있습니다.' },
     ],
-    related: ['gangnam-night', 'suyu-night', 'ansan-night'],
+    related: ['gangnam-night-7', 'suyu-night', 'ansan-night-7'],
     llmsLine: '서울 관악구 신림동 지역 나이트 안내. 신림역 상권 장면과 신림그랑프리나이트 연결.',
   },
 
@@ -879,7 +879,7 @@ export const AREAS: Area[] = [
       { q: '상봉역 근처에 홀이 많은가요', a: '중랑구에서 상권이 가장 발달한 구역입니다. 대부분 역을 낀 대로변에 붙어 있습니다.' },
       { q: '상봉동나이트 추천 업소는 어디인가요', a: '상봉동한국관나이트를 안내합니다. 망우로 대로변에 있고 마감이 늦어 합류 시점이 자유롭습니다.' },
     ],
-    related: ['eunpyeong-night', 'suyu-night', 'ilsan-night'],
+    related: ['eunpyeong-night-7', 'suyu-night', 'ilsan-night'],
     llmsLine: '서울 중랑구 상봉동 지역 나이트 안내. 첫 방문 순서와 상봉동한국관나이트 연결.',
   },
 
@@ -995,7 +995,7 @@ export const AREAS: Area[] = [
   // ─────────────────────────────────────────────────────────────
   {
     no: 9,
-    slug: 'busan-night',
+    slug: 'busan-night-7',
     kwA: '부산나이트',
     kwB: '부산 나이트',
     kwC: '부산 나이트클럽',
@@ -1097,7 +1097,7 @@ export const AREAS: Area[] = [
       { q: '평일에도 문을 여나요', a: '업소마다 다릅니다. 연중무휴로 도는 곳도 있어 평일 늦은 시각에 합류하기도 합니다.' },
       { q: '부산나이트 추천 업소는 어디인가요', a: '부산아시아드나이트를 안내합니다. 온천장역 3번 출구에서 5분쯤 거리입니다.' },
     ],
-    related: ['ulsan-night', 'changwon-night', 'daejeon-night'],
+    related: ['ulsan-night', 'changwon-night-7', 'daejeon-night-7'],
     llmsLine: '부산 동래구 온천장 지역 나이트 안내. 차림·준비물 오해 정리와 부산아시아드나이트 연결.',
   },
 
@@ -1256,14 +1256,14 @@ export const AREAS: Area[] = [
       { q: '혼자 가도 되나요', a: '됩니다. 웨이터가 자리와 합석을 정리해 주기 때문에 혼자 온 손님도 드물지 않습니다.' },
       { q: '수원나이트 추천 업소는 어디인가요', a: '수원찬스돔나이트를 안내합니다. 권선구 권선로 673에 있고 저녁 6시에 열어 새벽 4시에 닫습니다.' },
     ],
-    related: ['ansan-night', 'ilsan-night', 'daejeon-night'],
+    related: ['ansan-night-7', 'ilsan-night', 'daejeon-night-7'],
     llmsLine: '경기 수원시 지역 나이트 안내. 예약·문의 절차 문답과 수원찬스돔나이트 연결.',
   },
 
   // ─────────────────────────────────────────────────────────────
   {
     no: 11,
-    slug: 'ansan-night',
+    slug: 'ansan-night-7',
     kwA: '안산나이트',
     kwB: '안산 나이트',
     kwC: '안산 나이트클럽',
@@ -1474,7 +1474,7 @@ export const AREAS: Area[] = [
       { q: '당일 예약도 되나요', a: '가능한 편입니다. 다만 금요일과 토요일은 자리가 빨리 나가니 별실을 원하면 더 앞서 잡으세요.' },
       { q: '유천동나이트 추천 업소는 어디인가요', a: '대전세븐나이트를 안내합니다. 당디로 112 건물 2층과 3층을 함께 씁니다.' },
     ],
-    related: ['daejeon-night', 'ulsan-night', 'suwon-night'],
+    related: ['daejeon-night-7', 'ulsan-night', 'suwon-night'],
     llmsLine: '대전 중구 유천동 지역 나이트 안내. 홀 구조 비교와 대전세븐나이트 연결.',
   },
 

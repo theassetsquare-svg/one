@@ -28,8 +28,8 @@ function 안내고지고르기(씨: unknown) {
 // 불광동호박나이트는 별개 가게이므로 여기 nav에 넣지 않습니다 (HobakLayout 사용).
 const navItems = [
   { href: '/event/', label: '이벤트' },
-  { href: '/area/first-visit/', label: '첫방문' },
-  { href: '/access/', label: '오시는길' },
+  { href: '/area/first-visit-7/', label: '첫방문' },
+  { href: '/access-7/', label: '오시는길' },
   { href: '/faq-3/', label: 'FAQ' },
   { href: '/review/', label: '후기' },
   { href: '/contact/', label: '연락처' },

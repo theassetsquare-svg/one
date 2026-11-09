@@ -52,7 +52,7 @@ export default function HobakLayout({
     <>
       <nav aria-label="주요 메뉴">
         <div className="ni">
-          <a href="/area/bulgwangdong-hobak-night-guide/" className="logo">
+          <a href="/area/bulgwangdong-hobak-night-guide-7/" className="logo">
             🍺 불광동호박나이트
           </a>
           <div className="nl">

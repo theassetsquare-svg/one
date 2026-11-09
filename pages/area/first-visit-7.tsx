@@ -11,13 +11,13 @@ export default function FirstVisit() {
       <SEO
         title="대전원나이트 첫 방문 6단계 가이드 — 입장·드레스코드·예약"
         description="처음 들르시는 분께 필요한 6단계. 38세 이상 신분증, 22시 전 여성 차비 3만원, 드레스코드, 주차, 결제까지 한 번에 정리했습니다. 도착 전 카톡 권장."
-        path="/area/first-visit/"
+        path="/area/first-visit-7/"
         ogImage="https://c.nolcool.com/og/first-visit.png"
         ogImageAlt="대전원나이트 첫 방문 가이드"
         ogTitle="대전원나이트 첫 방문 6단계 가이드"
         ogDesc="38세+ 처음 가시는 분께 안내."
       />
-      <Schema image="https://c.nolcool.com/og/first-visit.png" path="/area/first-visit/" crumb="첫방문" pageType="WebPage" pageName="첫 방문 6단계 가이드" />
+      <Schema image="https://c.nolcool.com/og/first-visit.png" path="/area/first-visit-7/" crumb="첫방문" pageType="WebPage" pageName="첫 방문 6단계 가이드" />
       <Layout>
         <div className="hero">
           <h1>대전원나이트 첫 방문 가이드</h1>
@@ -78,7 +78,7 @@ export default function FirstVisit() {
               이 쪽에 적지 않았습니다. 지어낸 숫자를 보고 오시면 헛걸음이 됩니다.
             </p>
           </section>
-          <RelatedLinks current="/area/first-visit/" />
+          <RelatedLinks current="/area/first-visit-7/" />
         </div>
       </Layout>
     </>
