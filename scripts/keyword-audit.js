@@ -6,12 +6,12 @@ const PAGES = [
   '/',
   '/event',
   '/story',
-  '/atmosphere',
+  '/atmosphere-7',
   '/area/first-visit-7/',
   '/access-7',
   '/faq-3',
   '/review',
-  '/contact',
+  '/contact-7',
 ];
 
 // Keywords to monitor for stuffing — primary brand/local keywords

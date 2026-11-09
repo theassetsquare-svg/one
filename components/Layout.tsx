@@ -32,7 +32,7 @@ const navItems = [
   { href: '/access-7/', label: '오시는길' },
   { href: '/faq-3/', label: 'FAQ' },
   { href: '/review/', label: '후기' },
-  { href: '/contact/', label: '연락처' },
+  { href: '/contact-7/', label: '연락처' },
 ];
 
 export default function Layout({ children }: { children: ReactNode }) {

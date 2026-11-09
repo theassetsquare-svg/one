@@ -3,8 +3,8 @@ import AreaSchema from '@/components/area/AreaSchema';
 import AreaPage from '@/components/area/AreaPage';
 import { areaBySlug } from '@/lib/area';
 
-// 각도4 · 처음 가는 사람 시점
-const area = areaBySlug('sangbong-night');
+// 각도10 · 짧은 요약형
+const area = areaBySlug('ilsan-night-7');
 
 export default function Page() {
   return (

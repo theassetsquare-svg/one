@@ -47,8 +47,8 @@ const OWN_PAGES = [
   { file: 'access.png', url: '/access-7', topic: '오시는 길' },
   { file: 'faq.png', url: '/faq-3', topic: '자주 묻는 질문' },
   { file: 'review.png', url: '/review', topic: '방문 후기' },
-  { file: 'contact.png', url: '/contact', topic: '예약 문의' },
-  { file: 'atmosphere.png', url: '/atmosphere', topic: '홀 분위기' },
+  { file: 'contact.png', url: '/contact-7', topic: '예약 문의' },
+  { file: 'atmosphere.png', url: '/atmosphere-7', topic: '홀 분위기' },
   { file: 'story.png', url: '/story', topic: '가게 이야기' },
 ];
 

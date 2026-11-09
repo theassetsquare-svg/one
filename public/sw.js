@@ -1,5 +1,5 @@
 const CACHE = 'one-5ei-v2026-05-21';
-const ASSETS = ['/', '/event', '/contact', '/site.webmanifest', '/og/og-search-thumb.png'];
+const ASSETS = ['/', '/event', '/contact-7', '/site.webmanifest', '/og/og-search-thumb.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)));

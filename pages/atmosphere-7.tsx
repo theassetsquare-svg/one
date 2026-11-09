@@ -11,13 +11,13 @@ export default function Atmosphere() {
       <SEO
         title="대전원나이트 분위기 — 38세 이상 동년배가 모이는 자리"
         description="같은 연령대 손님들이 부담 없이 어울릴 수 있는 가게 분위기. 7080·90s·발라드 위주 음악과 여유로운 테이블, 신분증 검사 철저, 응대는 현장 맡습니다."
-        path="/atmosphere"
+        path="/atmosphere-7"
         ogImage="https://c.nolcool.com/og/atmosphere.png"
         ogImageAlt="대전원나이트 분위기 — 만 38세 이상 손님 중심 홀"
         ogTitle="대전원나이트 분위기 — 38세+ 동년배 자리"
         ogDesc="음악·자리·손님층·안전 네 가지 한눈에."
       />
-      <Schema image="https://c.nolcool.com/og/atmosphere.png" path="/atmosphere" crumb="분위기" pageType="WebPage" pageName="분위기 — 38세+ 동년배 자리" />
+      <Schema image="https://c.nolcool.com/og/atmosphere.png" path="/atmosphere-7" crumb="분위기" pageType="WebPage" pageName="분위기 — 38세+ 동년배 자리" />
       <Layout>
         <div className="hero">
           <h1>대전원나이트 분위기</h1>
@@ -70,7 +70,7 @@ export default function Atmosphere() {
               않았습니다. 정확한 배치가 궁금하시면 방문 전에 문의해 주십시오.
             </p>
           </section>
-          <RelatedLinks current="/atmosphere" />
+          <RelatedLinks current="/atmosphere-7" />
         </div>
       </Layout>
     </>
