@@ -27,7 +27,7 @@ function 안내고지고르기(씨: unknown) {
 // 대전원나이트 전용 레이아웃.
 // 불광동호박나이트는 별개 가게이므로 여기 nav에 넣지 않습니다 (HobakLayout 사용).
 const navItems = [
-  { href: '/event/', label: '이벤트' },
+  { href: '/event-9/', label: '이벤트' },
   { href: '/area/first-visit-7/', label: '첫방문' },
   { href: '/access-7/', label: '오시는길' },
   { href: '/faq-3/', label: 'FAQ' },

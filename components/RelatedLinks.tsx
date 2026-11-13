@@ -3,7 +3,7 @@ import Link from 'next/link';
 type Related = { href: string; label: string; hint: string };
 
 const ALL: Record<string, Related> = {
-  '/event': { href: '/event/', label: '이벤트', hint: '여성 손님 차비 + 맥주' },
+  '/event-9': { href: '/event-9/', label: '이벤트', hint: '여성 손님 차비 + 맥주' },
   '/story': { href: '/story/', label: '가게 이야기', hint: '운영 철학과 응대 약속' },
   '/atmosphere-7': { href: '/atmosphere-7/', label: '분위기', hint: '음악·자리·손님층' },
   '/area/first-visit-7/': { href: '/area/first-visit-7/', label: '첫 방문', hint: '6단계 가이드' },

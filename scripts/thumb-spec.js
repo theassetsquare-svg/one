@@ -42,7 +42,7 @@ const PICK = collect(read('lib/pick.ts'), 'nameA');
 
 /** 대전원나이트 전용 사이트 8페이지 — 규칙 C. 소제목만 페이지별로 다르게 둡니다. */
 const OWN_PAGES = [
-  { file: 'event.png', url: '/event', topic: '이벤트 안내' },
+  { file: 'event.png', url: '/event-9', topic: '이벤트 안내' },
   { file: 'first-visit.png', url: '/area/first-visit-7/', topic: '첫 방문 안내' },
   { file: 'access.png', url: '/access-7', topic: '오시는 길' },
   { file: 'faq.png', url: '/faq-3', topic: '자주 묻는 질문' },

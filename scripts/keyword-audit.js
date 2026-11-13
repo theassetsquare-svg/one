@@ -4,7 +4,7 @@ const https = require('https');
 const SITE = 'https://c.nolcool.com';
 const PAGES = [
   '/',
-  '/event',
+  '/event-9',
   '/story',
   '/atmosphere-7',
   '/area/first-visit-7/',
