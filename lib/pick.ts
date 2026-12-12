@@ -30,7 +30,7 @@ export type PickFaq = { q: string; a: string };
 export type PickCheck = { title: string; items: string[] };
 export type PickSection = { id: string; h2: string; paras: string[]; check?: PickCheck };
 
-export type PickContact = { nick: string; display: string; href: string; e164: string };
+export type PickContact = { nick: string; display: string; href: string; e164: string; /** [유재석홍길동 2026-12-13] 붙어 있으면: 「광고」 라벨 0 · 바 = 가게 예약담당 닉 번호 · 관계 고지 = 이 문장 · 바닥 「예약」 줄 0 */ rel?: string };
 
 export type PickVenue = {
   /** 1~40 */
@@ -1000,7 +1000,8 @@ export const VENUES: PickVenue[] = [
     title: '대전원나이트, 연령대가 또렷한 곳을 찾는 기준',
     description:
       '대전원나이트는 출입이 만 38세 이상으로 정해져 있어 손님층이 또렷합니다. 대전 동구 용전동 복합터미널 인근이며 요일에 따라 마감 시간이 다릅니다. 정리했습니다.',
-    ogAlt: '대전원나이트 대전 동구 용전동 만 38세 이상 선택 기준 안내 카드',
+    ogAlt: '대전원나이트 · 홍길동 · 010-3242-1504',
+    contact: { nick: '홍길동', display: '010-3242-1504', href: 'tel:01032421504', e164: '+82-10-3242-1504', rel: '이 페이지의 예약 연락처는 대전원나이트 예약담당 홍길동이 직접 낸 번호로, 업소 제공 정보를 그대로 실었습니다(확인일 2026-12-13). 현장 상황과 다를 수 있으니 방문 전에 확인이 필요합니다.' },   // [유재석홍길동 2026-12-13] 예약담당 세트
     ogLines: ['대전', '원나이트'],
     ogRegion: '대전 동구 용전동',
     answer3: [
@@ -1017,7 +1018,7 @@ export const VENUES: PickVenue[] = [
       { label: '출입 연령', value: '만 38세 이상' },
       { label: '영업시간', value: '일~목 저녁 8시 ~ 새벽 2시 30분 / 금·토 저녁 8시 ~ 새벽 3시 30분' },
       { label: '업종', value: '성인 나이트클럽' },
-      { label: '문의', value: '광고문의 카카오톡 besta12' },
+      { label: '문의', value: '홍길동 010-3242-1504' },
     ],
     sections: [
       {
@@ -1493,7 +1494,8 @@ export const VENUES: PickVenue[] = [
     title: '답십리미라클나이트, 정보가 적을 때 고르는 기준',
     description:
       '답십리미라클나이트는 주소·역·층·연령이 모두 공개 자료로 확인되지 않습니다. 정보가 없는 곳을 고를 때 어떤 순서로 확인해야 하는지 기준으로 정리했습니다.',
-    ogAlt: '답십리미라클나이트 · 광고문의 · 카톡 besta12',
+    ogAlt: '답십리미라클나이트 · 유재석 · 010-8156-6558',
+    contact: { nick: '유재석', display: '010-8156-6558', href: 'tel:01081566558', e164: '+82-10-8156-6558', rel: '이 페이지의 예약 연락처는 답십리미라클나이트 예약담당 유재석이 직접 낸 번호로, 업소 제공 정보를 그대로 실었습니다(확인일 2026-12-13). 현장 상황과 다를 수 있으니 방문 전에 확인이 필요합니다.' },   // [유재석홍길동 2026-12-13] 예약담당 세트
     ogLines: ['답십리', '미라클나이트'],
     ogRegion: '서울 동대문구 답십리',
     answer3: [
@@ -1510,7 +1512,7 @@ export const VENUES: PickVenue[] = [
       { label: '출입 연령', value: '확인 불가' },
       { label: '영업시간', value: '확인 불가' },
       { label: '업종', value: '확인 불가' },
-      { label: '문의', value: '광고문의 카카오톡 besta12' },
+      { label: '문의', value: '유재석 010-8156-6558' },
     ],
     sections: [
       {

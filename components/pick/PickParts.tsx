@@ -94,7 +94,7 @@ export function FactTable({ venue }: { venue: PickVenue }) {
             .map((f) => (
             <tr key={f.label}>
               <th scope="row">{f.label}</th>
-              <td>{f.value}</td>
+              <td>{f.label === '문의' && venue.contact?.rel ? <a href={venue.contact.href}>{venue.contact.nick} {venue.contact.display}</a> : f.value}</td>
             </tr>
           ))}
         </tbody>
@@ -137,7 +137,9 @@ export function Verdict({ venue }: { venue: PickVenue }) {
       {venue.verdict.paras.map((p) => (
         <p key={p}>{p}</p>
       ))}
-      {venue.contact ? (
+      {venue.contact && venue.contact.rel ? (
+        <p>자리와 인원은 예약담당 {venue.contact.nick} 번호로 물어보면 정리됩니다.</p>
+      ) : venue.contact ? (
         <p>
           자리와 인원은 {venue.contact.nick} <a href={venue.contact.href}>{venue.contact.display}</a> 로 물어보면
           정리됩니다.

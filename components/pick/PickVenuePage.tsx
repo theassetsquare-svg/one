@@ -55,7 +55,7 @@ export default function PickVenuePage({ slug }: { slug: string }) {
           <header className="pk-hero">
             {/* ★ 설계도 4장 — 광고주 쪽에는 상단에 「광고」 라벨을 단다.
                 담당자 세트(contact)가 실린 쪽이 곧 광고가 실린 쪽이다. */}
-            {venue.contact ? (
+            {venue.contact && !venue.contact.rel ? (
               <p
                 className="ad-label"
                 style={{

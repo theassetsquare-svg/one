@@ -173,7 +173,7 @@ export default function NightLayout({ venue, children }: { venue: NightVenue; ch
       </nav>
 
       <main>
-        {isA && venue.contact ? (
+        {isA && venue.contact && !venue.contact.rel ? (
               <p className="ad-label" style={{ display: "inline-block", margin: "0 0 10px", padding: "3px 10px", border: "1px solid #c9a227", borderRadius: 4, fontSize: 12, color: "#c9a227", letterSpacing: ".04em" }}>광고</p>
             ) : null}
         {children}
@@ -186,20 +186,23 @@ export default function NightLayout({ venue, children }: { venue: NightVenue; ch
         <p>{venue.region}</p>
         {venue.openingHours ? <p>{venue.openingHours.humanText}</p> : null}
         {venue.ageFull ? <p>{venue.ageFull}만 출입 가능</p> : null}
-        {isA && venue.contact ? (
+        {isA && venue.contact && !venue.contact.rel ? (
           <p>
             예약 {venue.contact.nick} <a href={venue.contact.href}>{venue.contact.display}</a>
           </p>
         ) : null}
         <AdContact />
         <p className="legal-note">© 2026 {venue.nameA} 안내 페이지</p>
-              <p style={{ margin: "8px 0 0", fontSize: 13, lineHeight: 1.7, color: "#9aa0a6" }}>{고지고르기(venue.slug, !!venue.contact)}{venue.adNote ? ' ' + venue.adNote : ''}</p>
+              <p style={{ margin: "8px 0 0", fontSize: 13, lineHeight: 1.7, color: "#9aa0a6" }}>{venue.contact?.rel ? venue.contact.rel + " 만 19세 이상만 출입할 수 있습니다." : 고지고르기(venue.slug, !!venue.contact)}{venue.adNote ? ' ' + venue.adNote : ''}</p>
         <p className="cafe-link" style={{ margin: "14px 0 0", fontSize: 14, lineHeight: 1.7 }}><a href="https://nolcool.com/cafe/?utm_source=c&utm_medium=site_link&utm_campaign=cafe" rel="noopener">놀쿨 카페 안내 →</a></p>
 </footer>
 
       {/* 하단 고정 전화바 — 스크롤해도 움직이지 않습니다. 조상 래퍼 없이 최상단에 둡니다. */}
       {isA && venue.contact ? (
         <div className="callbar" role="complementary" aria-label="전화 연결">
+          {venue.contact.rel ? (
+            <a href={venue.contact.href} aria-label={`전화 걸기 ${venue.contact.display}`}>{venue.contact.display}</a>
+          ) : (
           <a href={venue.contact.href} aria-label={`${venue.nameA} ${venue.contact.nick} ${venue.contact.display} 전화 걸기`}>
             <span aria-hidden="true">📞</span>
             <span className="cbar-sub">
@@ -207,6 +210,7 @@ export default function NightLayout({ venue, children }: { venue: NightVenue; ch
             </span>
             <span className="cbar-tel">{venue.contact.display}</span>
           </a>
+          )}
         </div>
       ) : (
         <div className="callbar" role="complementary" aria-label="광고 제휴 문의">

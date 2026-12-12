@@ -74,7 +74,7 @@ export default function PickLayout({
         {(footerLines || []).map((l) => (
           <p key={l}>{l}</p>
         ))}
-        {contact ? (
+        {contact && !contact.rel ? (
           <p>
             예약 {contact.nick} <a href={contact.href}>{contact.display}</a>
           </p>
@@ -83,12 +83,15 @@ export default function PickLayout({
         <p className="legal-note">
           © 2026 전국 나이트, 고르는 기준 — 특정 업소 소속이 아닌 선택 기준 안내 페이지입니다.
         </p>
-              <p style={{ margin: "8px 0 0", fontSize: 13, lineHeight: 1.7, color: "#9aa0a6" }}>{고지고르기(barName ?? null, !!contact)}</p>
+              <p style={{ margin: "8px 0 0", fontSize: 13, lineHeight: 1.7, color: "#9aa0a6" }}>{contact?.rel ? contact.rel + " 만 19세 이상만 출입할 수 있습니다." : 고지고르기(barName ?? null, !!contact)}</p>
         <p className="cafe-link" style={{ margin: "14px 0 0", fontSize: 14, lineHeight: 1.7 }}><a href="https://nolcool.com/cafe/?utm_source=c&utm_medium=site_link&utm_campaign=cafe" rel="noopener">놀쿨 카페 안내 →</a></p>
 </footer>
 
       {contact ? (
         <div className="pkbar" role="complementary" aria-label="전화 연결">
+          {contact.rel ? (
+            <a href={contact.href} aria-label={`전화 걸기 ${contact.display}`}>{contact.display}</a>
+          ) : (
           <a href={contact.href} aria-label={`${barName || ''} ${contact.nick} ${contact.display} 전화 걸기`.trim()}>
             <span aria-hidden="true">📞</span>
             <span className="pkbar-sub">
@@ -96,6 +99,7 @@ export default function PickLayout({
             </span>
             <span className="pkbar-tel">{contact.display}</span>
           </a>
+          )}
         </div>
       ) : (
         <div className="pkbar" role="complementary" aria-label="광고문의">

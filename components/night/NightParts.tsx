@@ -44,7 +44,7 @@ export function ClosingCta({ venue }: { venue: NightVenue }) {
       <div className="nb-cta">
         <p>{venue.nameA} 자리 문의는 전화 한 통이면 정리됩니다.</p>
         <a href={venue.contact.href} className="nb-num">
-          {venue.contact.nick} {venue.contact.display}
+          {venue.contact.rel ? '예약담당 ' : ''}{venue.contact.nick} {venue.contact.display}
         </a>
       </div>
     );

@@ -35,7 +35,7 @@ export type NightVenue = {
   nameC: string;
   group: NightGroup;
   /** 고정바·본문 마지막에 노출할 담당자 (A그룹만) */
-  contact?: { nick: string; display: string; href: string; e164: string };
+  contact?: { nick: string; display: string; href: string; e164: string; /** [유재석홍길동 2026-12-13] 붙어 있으면: 「광고」 라벨 0 · 바 = 가게 예약담당 닉 번호 · 관계 고지 = 이 문장 · 바닥 「예약」 줄 0 */ rel?: string };
   /** 썸네일을 바꿨을 때 캐시를 피하려고 붙이는 판 번호. 없으면 기존 파일명 그대로. */
   ogV?: string;
   /** 광고주 쪽 고지 줄 뒤에 붙는 한 줄(광고 · 업소 제공 정보 · 확인일 · 바뀔 수 있음). 있을 때만 그린다. */
@@ -316,7 +316,8 @@ export const VENUES: NightVenue[] = [
     nameA: '대전원나이트',
     nameB: '대전 원나이트',
     nameC: '대전 나이트클럽',
-    group: 'B',
+    group: 'A',
+    contact: { nick: '홍길동', display: '010-3242-1504', href: 'tel:01032421504', e164: '+82-10-3242-1504', rel: '이 페이지의 예약 연락처는 대전원나이트 예약담당 홍길동이 직접 낸 번호로, 업소 제공 정보를 그대로 실었습니다(확인일 2026-12-13). 현장 상황과 다를 수 있으니 방문 전에 확인이 필요합니다.' },   // [유재석홍길동 2026-12-13] 예약담당 세트
     addressLocality: '동구',
     addressRegion: '대전광역시',
     region: '대전 동구 용전동',
@@ -326,7 +327,7 @@ export const VENUES: NightVenue[] = [
     title: '대전원나이트 밤이 흐르는 순서 용전동 만 38세 이상',
     description:
       '대전원나이트의 하룻밤을 저녁 8시부터 문 닫을 때까지 시간 순으로 따라갑니다. 만 38세 이상 기준과 용전동 복합터미널 인근 위치도 함께 정리했습니다.',
-    ogAlt: '대전원나이트 대전 동구 용전동 만 38세 이상 홀 안내 카드',
+    ogAlt: '대전원나이트 · 홍길동 · 010-3242-1504',
     ogBg: '#8C1B1B',
     ogRegion: '대전 동구 용전동',
     answerLine:
