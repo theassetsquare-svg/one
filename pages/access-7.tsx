@@ -12,12 +12,12 @@ export default function Access() {
         title="대전원나이트 오시는 길 — 대전 시내·청주·세종 30분, 주차 안내"
         description="가게는 시내에 있으며 청주·세종에서 자차로 약 30분 거리. 주차장·택시·교통편을 한 번에 정리했습니다. 도착 전에 교통편을 한 번 더 확인해 두시면 편합니다."
         path="/access-7"
-        ogImage="https://c.nolcool.com/og/access.png"
-        ogImageAlt="대전원나이트 오시는 길 — 대전 시내·청주·세종 30분 거리 안내"
+        ogImage="https://c.nolcool.com/og/t-c-access-7-hgd-88145f51.png"
+        ogImageAlt="대전원나이트 · 홍길동 · 010-3242-1504"
         ogTitle="대전원나이트 오시는 길"
         ogDesc="대전 시내 + 청주·세종 30분 거리, 주차·택시 안내."
       />
-      <Schema image="https://c.nolcool.com/og/access.png" path="/access-7" crumb="오시는길" pageType="WebPage" pageName="오시는 길 — 시내·청주·세종 30분" />
+      <Schema image="https://c.nolcool.com/og/t-c-access-7-hgd-88145f51.png" path="/access-7" crumb="오시는길" pageType="WebPage" pageName="오시는 길 — 시내·청주·세종 30분" />
       <Layout>
         <div className="hero">
           <h1>대전원나이트 오시는 길</h1>
@@ -25,7 +25,7 @@ export default function Access() {
         </div>
         <div className="container">
           {/* og:image 와 동일한 파일 — 네이버 썸네일 후보로 본문에 실제 노출합니다. */}
-          <PageThumb src="/og/access.png" alt="대전원나이트 오시는 길 — 대전 시내·청주·세종 30분 거리 안내" />
+          <PageThumb src="/og/t-c-access-7-hgd-88145f51.png" alt="대전원나이트 · 홍길동 · 010-3242-1504" />
 
           <PolicyBanner page="access" />
           <section aria-labelledby="ac-h">
@@ -33,7 +33,7 @@ export default function Access() {
             <div className="bento">
               <div className="bic">
                 <h3>📍 위치</h3>
-                <p>대전광역시 시내. 자세한 위치는 카톡 besta12 안내.</p>
+                <p>대전광역시 시내. 자세한 위치는 예약담당 홍길동 번호로 물으면 알려 줍니다.</p>
               </div>
               <div className="bic">
                 <h3>🛣️ 청주에서</h3>
@@ -53,7 +53,7 @@ export default function Access() {
               </div>
               <div className="bic">
                 <h3>💬 길안내</h3>
-                <p>푸터의 광고문의 카톡 아이디 besta12. 도착 전 문의하면 자세히 안내.</p>
+                <p>도착 전에 예약담당 홍길동 번호로 전화하면 주차와 입구를 자세히 안내.</p>
               </div>
             </div>
           </section>

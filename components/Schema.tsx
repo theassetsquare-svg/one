@@ -66,6 +66,7 @@ export default function Schema({
           },
         ],
         acceptsReservations: true,
+        telephone: '+82-10-3242-1504',
         image: image ?? `${SITE}/og/og-search-thumb.png`,
         description:
           '38세 이상 입장. 10시 이전 여성 손님 2가지 모두 받습니다 (차비 3만원 + 맥주 서비스).',

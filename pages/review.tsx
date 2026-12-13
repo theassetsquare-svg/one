@@ -12,12 +12,12 @@ export default function Review() {
         title="대전원나이트 후기 — 38세 이상 단골들이 말하는 진짜 분위기"
         description="가게를 다녀가신 같은 연령대 단골 손님들이 직접 말해주신 진짜 분위기. 자리·여성 혜택·응대 만족도를 사실 그대로 정리했으며, 별점이나 평점은 사용하지 않습니다."
         path="/review"
-        ogImage="https://c.nolcool.com/og/review.png"
-        ogImageAlt="대전원나이트 후기 모음"
+        ogImage="https://c.nolcool.com/og/t-c-review-hgd-bdd25dab.png"
+        ogImageAlt="대전원나이트 · 홍길동 · 010-3242-1504"
         ogTitle="대전원나이트 후기 — 단골 진짜 분위기"
         ogDesc="가짜 별점 없음. 38세+ 손님 실제 의견 기반."
       />
-      <Schema image="https://c.nolcool.com/og/review.png" path="/review" crumb="후기" pageType="WebPage" pageName="단골 후기" />
+      <Schema image="https://c.nolcool.com/og/t-c-review-hgd-bdd25dab.png" path="/review" crumb="후기" pageType="WebPage" pageName="단골 후기" />
       <Layout>
         <div className="hero">
           <h1>대전원나이트 후기</h1>
@@ -25,7 +25,7 @@ export default function Review() {
         </div>
         <div className="container">
           {/* og:image 와 동일한 파일 — 네이버 썸네일 후보로 본문에 실제 노출합니다. */}
-          <PageThumb src="/og/review.png" alt="대전원나이트 후기 모음" />
+          <PageThumb src="/og/t-c-review-hgd-bdd25dab.png" alt="대전원나이트 · 홍길동 · 010-3242-1504" />
 
           <PolicyBanner page="review" />
           <section aria-labelledby="rv-h">

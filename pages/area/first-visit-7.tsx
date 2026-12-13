@@ -12,12 +12,12 @@ export default function FirstVisit() {
         title="대전원나이트 첫 방문 6단계 가이드 — 입장·드레스코드·예약"
         description="처음 들르시는 분께 필요한 6단계. 38세 이상 신분증, 22시 전 여성 차비 3만원, 드레스코드, 주차, 결제까지 한 번에 정리했습니다. 도착 전 카톡 권장."
         path="/area/first-visit-7/"
-        ogImage="https://c.nolcool.com/og/first-visit.png"
-        ogImageAlt="대전원나이트 첫 방문 가이드"
+        ogImage="https://c.nolcool.com/og/t-c-area-first-visit-7-hgd-090da8e2.png"
+        ogImageAlt="대전원나이트 · 홍길동 · 010-3242-1504"
         ogTitle="대전원나이트 첫 방문 6단계 가이드"
         ogDesc="38세+ 처음 가시는 분께 안내."
       />
-      <Schema image="https://c.nolcool.com/og/first-visit.png" path="/area/first-visit-7/" crumb="첫방문" pageType="WebPage" pageName="첫 방문 6단계 가이드" />
+      <Schema image="https://c.nolcool.com/og/t-c-area-first-visit-7-hgd-090da8e2.png" path="/area/first-visit-7/" crumb="첫방문" pageType="WebPage" pageName="첫 방문 6단계 가이드" />
       <Layout>
         <div className="hero">
           <h1>대전원나이트 첫 방문 가이드</h1>
@@ -25,7 +25,7 @@ export default function FirstVisit() {
         </div>
         <div className="container">
           {/* og:image 와 동일한 파일 — 네이버 썸네일 후보로 본문에 실제 노출합니다. */}
-          <PageThumb src="/og/first-visit.png" alt="대전원나이트 첫 방문 가이드" />
+          <PageThumb src="/og/t-c-area-first-visit-7-hgd-090da8e2.png" alt="대전원나이트 · 홍길동 · 010-3242-1504" />
 
           <PolicyBanner page="area/first-visit" />
           <section aria-labelledby="fv-h">

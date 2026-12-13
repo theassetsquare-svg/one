@@ -12,12 +12,12 @@ export default function Atmosphere() {
         title="대전원나이트 분위기 — 38세 이상 동년배가 모이는 자리"
         description="같은 연령대 손님들이 부담 없이 어울릴 수 있는 가게 분위기. 7080·90s·발라드 위주 음악과 여유로운 테이블, 신분증 검사 철저, 응대는 현장 맡습니다."
         path="/atmosphere-7"
-        ogImage="https://c.nolcool.com/og/atmosphere.png"
-        ogImageAlt="대전원나이트 분위기 — 만 38세 이상 손님 중심 홀"
+        ogImage="https://c.nolcool.com/og/t-c-atmosphere-7-hgd-7dbec2a4.png"
+        ogImageAlt="대전원나이트 · 홍길동 · 010-3242-1504"
         ogTitle="대전원나이트 분위기 — 38세+ 동년배 자리"
         ogDesc="음악·자리·손님층·안전 네 가지 한눈에."
       />
-      <Schema image="https://c.nolcool.com/og/atmosphere.png" path="/atmosphere-7" crumb="분위기" pageType="WebPage" pageName="분위기 — 38세+ 동년배 자리" />
+      <Schema image="https://c.nolcool.com/og/t-c-atmosphere-7-hgd-7dbec2a4.png" path="/atmosphere-7" crumb="분위기" pageType="WebPage" pageName="분위기 — 38세+ 동년배 자리" />
       <Layout>
         <div className="hero">
           <h1>대전원나이트 분위기</h1>
@@ -25,7 +25,7 @@ export default function Atmosphere() {
         </div>
         <div className="container">
           {/* og:image 와 동일한 파일 — 네이버 썸네일 후보로 본문에 실제 노출합니다. */}
-          <PageThumb src="/og/atmosphere.png" alt="대전원나이트 분위기 — 만 38세 이상 손님 중심 홀" />
+          <PageThumb src="/og/t-c-atmosphere-7-hgd-7dbec2a4.png" alt="대전원나이트 · 홍길동 · 010-3242-1504" />
 
           <PolicyBanner page="atmosphere" />
           <section aria-labelledby="atm-h">

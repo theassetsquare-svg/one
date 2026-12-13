@@ -12,12 +12,12 @@ export default function Event() {
         title="대전원나이트 이벤트 — 10시 이전 여성 손님 차비 3만원 + 맥주"
         description="22시 전에 입장하는 여성 손님께 차비 3만원과 기본 맥주 두 가지를 함께 드리는 가게 이벤트. 한 가지가 아니라 둘 다. 38세 이상 신분증 필수. 카톡 환영."
         path="/event-9"
-        ogImage="https://c.nolcool.com/og/event.png"
-        ogImageAlt="대전원나이트 이벤트 — 차비 3만원 + 맥주 기본 서비스"
+        ogImage="https://c.nolcool.com/og/t-c-event-9-hgd-d397fd13.png"
+        ogImageAlt="대전원나이트 · 홍길동 · 010-3242-1504"
         ogTitle="대전원나이트 이벤트 — 차비 3만원 + 맥주 둘 다"
         ogDesc="10시 이전 입장 여성 손님 두 가지 모두 보장."
       />
-      <Schema image="https://c.nolcool.com/og/event.png" path="/event-9" crumb="이벤트" pageType="WebPage" pageName="이벤트 — 여성 손님 차비 + 맥주" />
+      <Schema image="https://c.nolcool.com/og/t-c-event-9-hgd-d397fd13.png" path="/event-9" crumb="이벤트" pageType="WebPage" pageName="이벤트 — 여성 손님 차비 + 맥주" />
       <Layout>
         <div className="hero">
           <h1>대전원나이트 특별 이벤트</h1>
@@ -25,7 +25,7 @@ export default function Event() {
         </div>
         <div className="container">
           {/* og:image 와 동일한 파일 — 네이버 썸네일 후보로 본문에 실제 노출합니다. */}
-          <PageThumb src="/og/event.png" alt="대전원나이트 이벤트 — 차비 3만원 + 맥주 기본 서비스" />
+          <PageThumb src="/og/t-c-event-9-hgd-d397fd13.png" alt="대전원나이트 · 홍길동 · 010-3242-1504" />
 
           <PolicyBanner page="event" />
           <section aria-labelledby="ev-h">
@@ -44,8 +44,8 @@ export default function Event() {
                 <p>10시(22:00) 이전 도착 + 38세 이상 신분증 확인.</p>
               </div>
               <div className="bic">
-                <h3>💬 광고문의</h3>
-                <p>푸터의 광고문의 카톡 아이디 besta12. 단체·VIP 별도 안내.</p>
+                <h3>📞 단체·VIP</h3>
+                <p>단체·VIP 는 예약담당 홍길동 번호로 따로 안내.</p>
               </div>
             </div>
           </section>
