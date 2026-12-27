@@ -56,7 +56,7 @@ export default function HobakSchema() {
         acceptsReservations: true,
         image: `${SITE}/og/bulgwangdong-hobak-night.png`,
         description:
-          '서울 은평구 통일로 730 지하 1층에 있는 호박나이트. 지하철 3호선·6호선 불광역 인근. 영업시간 저녁 7시부터 새벽 5시까지. 예약·룸·단체 모임 문의 손흥민 010-2221-1937.',
+          '서울 은평구 통일로 730 지하 1층에 있는 호박나이트. 지하철 3호선·6호선 불광역 인근. 영업시간 저녁 7시부터 새벽 5시까지.',
       },
       {
         '@type': 'WebPage',
@@ -106,7 +106,7 @@ export default function HobakSchema() {
         name: '불광동호박나이트 예약 전화번호는?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: '예약 담당 손흥민 010-2221-1937입니다. 화면 하단 고정 전화바를 눌러도 바로 연결됩니다.',
+          text: '가게에 전화로 하시면 됩니다. 인원과 도착 시각을 먼저 말하면 빠릅니다.',
         },
       },
       {
@@ -114,7 +114,7 @@ export default function HobakSchema() {
         name: '불광동호박나이트 예약은 어떻게 하나요?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: '전화 한 통이면 예약·룸·단체 모임·길안내까지 안내해 드립니다. 손흥민 010-2221-1937.',
+          text: '가게에 전화 한 통이면 예약 · 룸 · 단체 모임 · 길을 한 번에 물어볼 수 있습니다.',
         },
       },
     ],

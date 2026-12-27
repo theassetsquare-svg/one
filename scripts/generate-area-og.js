@@ -55,7 +55,7 @@ const pickInk = (bg) => (contrast('#FFFFFF', bg) >= contrast('#111111', bg) ? '#
 
 // ── 업소 정의 (lib/night.ts 와 동일한 값) ───────────────────────
 const VENUES = [
-  { no: 1, slug: 'eunpyeong-night', lines: ['은평', '나이트'], region: '서울 은평구', bg: '#B3261E', group: 'A', nick: '손흥민', tel: '010-2221-1937' },
+  { no: 1, slug: 'eunpyeong-night', lines: ['은평', '나이트'], region: '서울 은평구', bg: '#B3261E', group: 'B' },
   { no: 2, slug: 'changwon-night', lines: ['창원', '나이트'], region: '경남 창원시', bg: '#145C4B', group: 'B', age: '만 27세 이상' }, // 2026-09-13 광고 해지 — 연락처 싣지 않음
   { no: 3, slug: 'ulsan-night', lines: ['울산', '나이트'], region: '울산 남구', bg: '#6E2C8F', group: 'B' }, // 2026-10-25 광고 해지 — 연락처 싣지 않음
   { no: 4, slug: 'gangnam-night', lines: ['강남', '나이트'], region: '서울 강남구', bg: '#0D3B66', group: 'A', nick: '펩시맨', tel: '010-5655-4866' },

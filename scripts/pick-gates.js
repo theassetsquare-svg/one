@@ -34,7 +34,6 @@ console.log(JSON.stringify(VENUES.map((v) => ({
 const VENUES = loadVenues();
 // ★광고주 정답표 2026-08-20 — 총 4명. scripts/advertisers.js 와 같은 값입니다.
 const PHONE_ALLOW = {
-  '010-2221-1937': 'bulgwang-hobak-night',
   '010-5655-4866': 'cheongdam-night',
 };
 const AD_LINK = 'https://open.kakao.com/o/sBesta12';
@@ -275,7 +274,7 @@ for (const p of PAGES) {
   }
 }
 push(
-  'G10 전화번호 허용표 (손흥민=불광동호박 / 펩시맨=청담, 그 외 0 · 울산챔피언 2026-10-25 해지)',
+  'G10 전화번호 허용표 (광고문의=불광동호박 / 펩시맨=청담, 그 외 0 · 울산챔피언 2026-10-25 해지)',
   g10fail.length === 0,
   g10fail.slice(0, 5).join(' | ') || '위반 0건 (허브·나머지 36곳 010- 패턴 0)'
 );

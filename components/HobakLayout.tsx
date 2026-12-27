@@ -38,13 +38,11 @@ function 고지고르기(씨: unknown, 광고쪽?: boolean) {
  * 대전원나이트 로고·메뉴·입장 정책(38세 이상)·여성 손님 혜택(차비 3만원 + 맥주)을
  * 이 레이아웃에 결코 넣지 마세요. 서로 링크도 걸지 않습니다.
  */
-export const CALL_NAME = '손흥민';
-export const CALL_TEL_DISPLAY = '010-2221-1937';
-export const CALL_TEL_HREF = 'tel:01022211937';
+/* 2026-12-20 대표님 — 불광동호박나이트는 광고문의. 담당 이름 · 번호를 싣지 않는다 */
 
 export default function HobakLayout({
   children,
-  /* ★ 2026-08-31 — 이 안내 쪽에도 담당자 광고(전화 010-2221-1937)가 실린다.
+  /* ★ 2026-08-31 — 이 안내 쪽에도 담당자 연락처가 실렸었다(12-20 부터 광고문의).
      광고를 실어 놓고 "제휴가 없다" 고 적으면 사실과 다른 고지가 된다. */
   광고쪽,
 }: { children: ReactNode; 광고쪽?: boolean }) {
@@ -59,7 +57,6 @@ export default function HobakLayout({
             <a href="#hb-intro">가게안내</a>
             <a href="#hb-access">오시는길</a>
             <a href="#hb-faq">자주묻는질문</a>
-            <a href={CALL_TEL_HREF}>전화예약</a>
           </div>
         </div>
       </nav>
@@ -70,9 +67,6 @@ export default function HobakLayout({
         </p>
         <p>서울특별시 은평구 통일로 730 지하 1층 · 지하철 3호선·6호선 불광역 인근</p>
         <p>영업시간 저녁 7시 ~ 새벽 5시</p>
-        <p>
-          예약 {CALL_NAME} <a href={CALL_TEL_HREF}>{CALL_TEL_DISPLAY}</a>
-        </p>
         <AdContact />
         <p className="legal-note">© 2026 불광동호박나이트</p>
               <p style={{ margin: "8px 0 0", fontSize: 13, lineHeight: 1.7, color: "#9aa0a6" }}>{고지고르기("hobak", !!광고쪽)}</p>
@@ -82,14 +76,10 @@ export default function HobakLayout({
       {/* 하단 고정 전화바 — 모바일/PC 모두 고정, 스크롤해도 움직이지 않음 */}
       <div className="cb-spacer" aria-hidden="true" />
       <div className="callbar">
-        <a
-          href={CALL_TEL_HREF}
-          className="cb-tel"
-          aria-label={`불광동호박나이트 ${CALL_NAME} ${CALL_TEL_DISPLAY} 전화 걸기`}
-        >
-          <span aria-hidden="true">📞</span>
-          <span className="cb-nm">불광동호박나이트 {CALL_NAME}</span>
-          <span className="cb-no">{CALL_TEL_DISPLAY}</span>
+        <a className="cb-tel">
+          <span aria-hidden="true">💬</span>
+          <span className="cb-nm">광고문의 카톡</span>
+          <span className="cb-no">besta12</span>
         </a>
       </div>
     </>

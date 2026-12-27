@@ -8,7 +8,7 @@
  *    - 광고주 4곳만 페이지에 담당자 번호를 답니다. (2026-08-20 정답표)
  *      (울산챔피언나이트 = 2026-10-25 광고 해지 · 연락처 싣지 않음)
  *      (창원룰루랄라나이트 = 2026-09-13 광고 해지 · 연락처 싣지 않음)
- *      손흥민 010-2221-1937 = 불광동호박나이트 페이지에만
+ *      불광동호박나이트 = 광고문의 (12-20)
  *      펩시맨 010-5655-4866 = 청담나이트 페이지에만
  *    - 나머지 36곳 + 허브 = 광고문의 카카오톡 besta12 (업소 사장님 대상 채널).
  *
@@ -388,7 +388,6 @@ export const VENUES: PickVenue[] = [
     nameA: '부산아시아드나이트',
     nameB: '부산 아시아드나이트',
     nameC: '동래구 나이트클럽',
-    contact: { nick: '새우깡', display: '010-3614-1056', href: 'tel:01036141056', e164: '+82-10-3614-1056' },
     region: '부산 동래구 온천동',
     addressLocality: '동래구',
     addressRegion: '부산광역시',
@@ -1196,7 +1195,6 @@ export const VENUES: PickVenue[] = [
     addressLocality: '은평구',
     addressRegion: '서울특별시',
     streetAddress: '통일로 730 지하 1층',
-    contact: { nick: '손흥민', display: '010-2221-1937', href: 'tel:01022211937', e164: '+82-10-2221-1937' },
     openingHours: { spec: [{ days: ALL, opens: '19:00', closes: '05:00' }], humanText: '매일 저녁 7시 ~ 새벽 5시' },
     axis: '두 개 노선이 만나는 역 바로 앞이라 어디서 출발해도 닿는 곳',
     title: '불광동호박나이트, 흩어져 모이는 날의 답',
@@ -1219,7 +1217,7 @@ export const VENUES: PickVenue[] = [
       { label: '출입 연령', value: '확인 불가' },
       { label: '영업시간', value: '매일 저녁 7시 ~ 새벽 5시' },
       { label: '업종', value: '성인 나이트클럽' },
-      { label: '예약·문의', value: '손흥민 010-2221-1937' },
+      { label: '광고문의', value: '카톡 besta12' },
     ],
     sections: [
       {
@@ -1279,12 +1277,12 @@ export const VENUES: PickVenue[] = [
       },
       {
         q: '불광동호박나이트 예약은 어떻게 하나요',
-        a: '손흥민 010-2221-1937로 전화하면 됩니다. 인원과 도착 시간을 알려 주면 자리를 잡아 줍니다.',
+        a: '가게에 전화하면 됩니다. 인원과 도착 시간을 알려 주면 자리를 잡아 줍니다.',
       },
     ],
     oneLine: '모이는 사람들의 출발점이 갈릴수록 이 위치가 값을 합니다.',
     related: ['nowon-hobak-night-2', 'gangseo-hobak-night-3', 'sangbong-hangukgwan-night'],
-    llmsLine: '서울 은평구 통일로 730 지하 1층, 3·6호선 불광역 앞. 저녁 7시~새벽 5시. 예약 손흥민 010-2221-1937.',
+    llmsLine: '서울 은평구 통일로 730 지하 1층, 3·6호선 불광역 앞. 저녁 7시~새벽 5시.',
   },
   {
     no: 13,

@@ -81,8 +81,7 @@ export const VENUES: NightVenue[] = [
     nameA: '불광동호박나이트',
     nameB: '불광동 호박나이트',
     nameC: '불광동 나이트클럽',
-    group: 'A',
-    contact: { nick: '손흥민', display: '010-2221-1937', href: 'tel:01022211937', e164: '+82-10-2221-1937' },
+    group: 'B',
     addressLocality: '은평구',
     addressRegion: '서울특별시',
     streetAddress: '통일로 730 지하 1층',
@@ -103,7 +102,7 @@ export const VENUES: NightVenue[] = [
       { label: '가장 가까운 역', value: '3호선·6호선 불광역, 도보 1분대' },
       { label: '영업시간', value: '매일 저녁 7시 ~ 새벽 5시' },
       { label: '업종', value: '성인 나이트클럽' },
-      { label: '예약·문의', value: '손흥민 010-2221-1937' },
+      { label: '광고문의', value: '카톡 besta12' },
     ],
     faqs: [
       {
@@ -128,7 +127,7 @@ export const VENUES: NightVenue[] = [
       },
       {
         q: '불광동호박나이트 예약은 어떻게 하나요',
-        a: '손흥민 010-2221-1937로 전화하면 됩니다. 인원과 도착 시간만 알려주면 자리를 맞춰 잡아 줍니다.',
+        a: '가게에 전화하면 됩니다. 인원과 도착 시간만 알려주면 자리를 맞춰 잡아 줍니다.',
       },
     ],
     related: ['cheongdam-night', 'sangbong-hangukgwan-night', 'sillim-grandprix-night'],
@@ -556,8 +555,7 @@ export const VENUES: NightVenue[] = [
     nameA: '부산아시아드나이트',
     nameB: '부산 아시아드나이트',
     nameC: '부산 나이트클럽',
-    group: 'A',
-    contact: { nick: '새우깡', display: '010-3614-1056', href: 'tel:01036141056', e164: '+82-10-3614-1056' },
+    group: 'B',
     addressLocality: '동래구',
     addressRegion: '부산광역시',
     streetAddress: '온천장로107번길 32 지하 1~2층',
