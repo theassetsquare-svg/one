@@ -685,7 +685,6 @@ export const VENUES: PickVenue[] = [
     nameA: '대전세븐나이트',
     nameB: '대전 세븐나이트',
     nameC: '중구 나이트클럽',
-    contact: { nick: '영탁', display: '010-7770-0869', href: 'tel:01077700869', e164: '+82-10-7770-0869' },
     ogV: '-v2',
     region: '대전 중구 유천동',
     addressLocality: '중구',
