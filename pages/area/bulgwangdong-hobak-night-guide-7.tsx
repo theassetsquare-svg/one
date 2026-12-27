@@ -32,7 +32,7 @@ export default function BulgwangdongHobakNight() {
     <>
       <SEO
         title="불광동호박나이트 — 은평구 통일로 730 지하 1층, 저녁 7시~새벽 5시"
-        description="불광동호박나이트 공식 안내. 서울 은평구 통일로 730 지하 1층, 지하철 3호선·6호선 불광역 인근. 영업시간 저녁 7시부터 새벽 5시까지. 처음 가는 분이 묻는 것을 모았습니다."
+        description="불광동호박나이트 안내. 서울 은평구 통일로 730 지하 1층, 지하철 3호선·6호선 불광역 인근. 영업시간 저녁 7시부터 새벽 5시까지. 처음 가는 분이 묻는 것을 모았습니다."
         path="/area/bulgwangdong-hobak-night-guide-7/"
         ogImage="https://c.nolcool.com/og/bulgwangdong-hobak-night.png"
         ogTitle="불광동호박나이트 — 통일로 730 지하 1층, 불광역에서 가는 길"
@@ -46,10 +46,9 @@ export default function BulgwangdongHobakNight() {
         icbm="37.6106, 126.9296"
       />
       <HobakSchema />
-      <HobakLayout 광고쪽>
+      <HobakLayout>
         <div className="hero">
           {/* 설계도 4장 — 광고주 쪽 상단 「광고」 라벨 (S4 2026-09-05) */}
-          <p className="ad-label" style={{ display: "inline-block", margin: "0 0 10px", padding: "3px 10px", border: "1px solid #c9a227", borderRadius: 4, fontSize: 12, color: "#c9a227", letterSpacing: ".04em" }}>광고</p>
           <h1>불광동호박나이트</h1>
           <p>서울 은평구 통일로 730 지하 1층 · 저녁 7시 ~ 새벽 5시</p>
         </div>
