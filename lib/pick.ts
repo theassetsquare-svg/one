@@ -1087,8 +1087,7 @@ export const VENUES: PickVenue[] = [
   {
     no: 11,
     slug: 'changwon-lululala-night-guide-3',
-    ogV: '-ad0924',   // 2026-09-24 광고주 복구 — 로또 표준 4줄 카드(새 파일 이름)
-    contact: { nick: '로또', display: '010-7528-4936', href: 'tel:01075284936', e164: '+82-10-7528-4936' },
+    ogV: '-ad0924',   // 2026-09-24 카드 파일 이름(11-22 부터 광고문의 카드)
     nameA: '창원룰루랄라나이트',
     nameB: '창원 룰루랄라나이트',
     nameC: '창원 나이트클럽',
@@ -1101,7 +1100,7 @@ export const VENUES: PickVenue[] = [
     title: '창원룰루랄라나이트, 상남동 지하 3층 조건',
     description:
       '창원룰루랄라나이트는 상남동 지하 3층에 있고 출입은 만 27세 이상입니다. 영업일과 연령 기준이 분명해 계산이 단순합니다. 확인된 정보와 체크 세 정리했습니다.',
-    ogAlt: '광고 · 창원룰루랄라나이트 · 로또 · 010-7528-4936',
+    ogAlt: '창원룰루랄라나이트 · 광고문의 카톡 besta12',
     ogLines: ['창원', '룰루랄라나이트'],
     ogRegion: '경남 창원 상남동',
     answer3: [

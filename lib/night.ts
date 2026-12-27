@@ -136,12 +136,11 @@ export const VENUES: NightVenue[] = [
   {
     no: 2,
     slug: 'changwon-lululala-night',
-    ogV: '-ad0924',   // 2026-09-24 광고주 복구 — 로또 표준 4줄 카드(새 파일 이름)
+    ogV: '-ad0924',   // 2026-09-24 카드 파일 이름(11-22 부터 광고문의 카드)
     nameA: '창원룰루랄라나이트',
     nameB: '창원 룰루랄라나이트',
     nameC: '창원 나이트클럽',
-    group: 'A',
-    contact: { nick: '로또', display: '010-7528-4936', href: 'tel:01075284936', e164: '+82-10-7528-4936' },
+    group: 'B',
     addressLocality: '창원시 성산구',
     addressRegion: '경상남도',
     streetAddress: '상남동 22-4 지하 3층',
@@ -152,7 +151,7 @@ export const VENUES: NightVenue[] = [
     title: '창원룰루랄라나이트 찾는 이유 넷 상남동 지하 3층',
     description:
       '창원룰루랄라나이트에 사람이 다시 오는 이유를 넷으로 끊어 정리했습니다. 만 27세 이상 기준부터 상남동 지하 3층 홀 구조까지, 가기 전에 알아둘 담았습니다.',
-    ogAlt: '광고 · 창원룰루랄라나이트 · 로또 · 010-7528-4936',
+    ogAlt: '창원룰루랄라나이트 · 광고문의 카톡 besta12',
     ogBg: '#0F4C81',
     ogRegion: '경남 창원 상남동',
     answerLine:
